@@ -1,3 +1,3 @@
 Here is a list of vocoders for DiffSinger.
 
-[nsf_hifigan](https://github.com/openvpi/vocoders/releases/tag/nsf-hifigan-v1)
+[nsf_hifigan](https://github.com/xunmengshe/OpenUtau/releases/tag/0.0.0.0)
