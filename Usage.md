@@ -7,9 +7,9 @@
 
 ## Usage
 1. Download [OpenUtau for Diffsinger](https://github.com/xunmengshe/OpenUtau/releases), extract, and run OpenUtau.exe
-2. Download the [vocoder](https://github.com/xunmengshe/OpenUtau/releases/download/0.0.0.0/nsf_hifigan.dsvocoder), and drag into OpenUtau to install.
-3. Download a voicebank and drag into OpenUtau to install.
-4. Choose the singer you have installed.
+2. Download the [vocoder](https://github.com/xunmengshe/OpenUtau/releases/download/0.0.0.0/nsf_hifigan.dsvocoder). Drag it into OpenUtau to install.
+3. Download a voicebank. Drag it into OpenUtau to install.
+4. Choose the singer you installed.
 5. Input lyrics in hanzi or pinyin. Use `+` for slur notes.
 
 ### Notes
