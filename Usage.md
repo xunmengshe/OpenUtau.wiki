@@ -1,0 +1,20 @@
+## Precautions
+1. Currently Diffsinger only supports Mandarin Chinese voicebanks. More languages are in development.
+2. OpenUtau for Diffsinger is still in development and testing. The official version of OpenUtau doesn't support Diffsinger. If OpenUtau shows a update dialog, please **don't update**. You will be able to download the updated OpenUtau for Diffsinger in this forked repo.
+3. The package format for Diffsinger voicebanks and vocoders may change in the future and break the compatibility. Please **don't redistribute** the software, vocoder and voicebank.
+4. All the text files are encoded in utf-8. If you don't know what it is, please use English letters and digits only.
+5. You can only use English letters and digits as file names and folder names.
+
+## Usage
+1. Download [OpenUtau for Diffsinger](https://github.com/xunmengshe/OpenUtau/releases), extract, and run OpenUtau.exe
+2. Download the [vocoder](https://github.com/xunmengshe/OpenUtau/releases/download/0.0.0.0/nsf_hifigan.dsvocoder), and drag into OpenUtau to install.
+3. Download a voicebank and drag into OpenUtau to install.
+4. Choose the singer you have installed.
+5. Input lyrics in hanzi or pinyin. Use `+` for slur notes.
+
+### Notes
+- Supported expressions: PITD (pitch curve), DYN (volume curve)
+- Pre-render is on by default. If your OpenUtau lags, you can turn pre-render off.
+- Preferences related to Diffsinger:
+  - Diffsinger Rendering speedup is 50 times by default. A smaller speedup may improve the quality of audio, but slow down the rendering.
+  - If you have a discrete graphics card, you can use DirectML to make rendering faster. Please set "Machine Learning Runner" to "directml", choose your discrete graphics card in "GPU" menu, and **restart your OpenUtau**.
