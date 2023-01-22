@@ -23,4 +23,4 @@
 ### Phonemizers
 OpenUtau for Diffsinger has two phonemizers for Diffsinger: "DIFFS ZH" and "DIFFS RHY". Both are located in ZH category.
 - DIFFS ZH is based on the built-in Vogen timing model. 
-- DIFFS RHY is based on the [Diffsinger rhythmizer timing model](https://github.com/openvpi/DiffSinger/releases/tag/v1.4.1). Before using, please [download the model](https://github.com/xunmengshe/OpenUtau/releases/download/0.0.0.0/rhythmizer_zh_opencpop_strict.dsvocoder) and drag it into OpenUtau to install.
+- DIFFS RHY is based on the [Diffsinger rhythmizer timing model](https://github.com/openvpi/DiffSinger/releases/tag/v1.4.1) which produces better result. Before using, please [download the model](https://github.com/xunmengshe/OpenUtau/releases/download/0.0.0.0/rhythmizer_zh_opencpop_strict.dsvocoder) and drag it into OpenUtau to install.
