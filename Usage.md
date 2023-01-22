@@ -14,8 +14,13 @@
 
 ### Notes
 - Supported expressions: PITD (pitch curve), DYN (volume curve)
-- Pre-render is on by default. If your OpenUtau lags, you can turn pre-render off.
+- Pre-render is on by default. If your OpenUtau lags, you can turn pre-render off in preferences.
 - Preferences related to Diffsinger:
   - Diffsinger Rendering speedup is 50 times by default. A smaller speedup may improve the quality of audio, but slow down the rendering.
   - If you have a discrete graphics card, you can use DirectML to make rendering faster. Please set "Machine Learning Runner" to "directml", choose your discrete graphics card in "GPU" menu, and **restart your OpenUtau**.
 <img src="https://user-images.githubusercontent.com/54425948/212444421-ad399723-d2ba-4e0e-9341-3aa40f502304.png" width="400"/>
+
+### Phonemizers
+OpenUtau for Diffsinger has two phonemizers for Diffsinger: "DIFFS ZH" and "DIFFS RHY". Both are located in ZH category.
+- DIFFS ZH is based on the built-in Vogen timing model. 
+- DIFFS RHY is based on the [Diffsinger rhythmizer timing model](https://github.com/openvpi/DiffSinger/releases/tag/v1.4.1). Before using, please [download the model](https://github.com/xunmengshe/OpenUtau/releases/download/0.0.0.0/rhythmizer_zh_opencpop_strict.dsvocoder) and drag it into OpenUtau to install.
