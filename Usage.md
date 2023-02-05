@@ -6,11 +6,10 @@
 5. You can only use English letters and digits as file names and folder names.
 
 ## Usage
-1. Download [OpenUtau for Diffsinger](https://github.com/xunmengshe/OpenUtau/releases), extract, and run OpenUtau.exe
-2. Download the [vocoder](https://github.com/xunmengshe/OpenUtau/releases/download/0.0.0.0/nsf_hifigan.dsvocoder). Drag it into OpenUtau to install.
-3. Download a voicebank. Drag it into OpenUtau to install.
-4. Choose the singer you installed.
-5. Input lyrics in hanzi or pinyin. Use `+` for slur notes. Use `AP` for breath.
+1. Download [OpenUtau for Diffsinger](https://github.com/xunmengshe/OpenUtau/releases). Choose the file with "DiffsingerPack" in its name (which is bundled with vocoder). Extract and run OpenUtau.exe. 
+2. Download a voicebank. Drag it into OpenUtau to install.
+3. Choose the singer you installed.
+4. Input lyrics in hanzi or pinyin. Use `+` for slur notes. Use `AP` for breath.
 
 ### Notes
 - Supported expressions: PITD (pitch curve), DYN (volume curve)
