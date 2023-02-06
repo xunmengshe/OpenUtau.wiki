@@ -20,6 +20,8 @@
 <img src="https://user-images.githubusercontent.com/54425948/212444421-ad399723-d2ba-4e0e-9341-3aa40f502304.png" width="400"/>
 
 ### Phonemizers
-OpenUtau for Diffsinger has two phonemizers for Diffsinger: "DIFFS ZH" and "DIFFS RHY". Both are located in ZH category.
-- DIFFS ZH is based on the built-in Vogen timing model. 
-- DIFFS RHY is based on the [Diffsinger rhythmizer timing model](https://github.com/openvpi/DiffSinger/releases/tag/v1.4.1) which produces better result. Before using, please [download the model](https://github.com/xunmengshe/OpenUtau/releases/download/0.0.0.0/rhythmizer_zh_opencpop_strict.dsvocoder) and drag it into OpenUtau to install.
+OpenUtau for Diffsinger has 4 phonemizers for Diffsinger: 
+- DIFFS ZH is located in ZH category. It is based on the built-in Vogen timing model. 
+- DIFFS RHY located in ZH category. It is based on the [Diffsinger rhythmizer timing model](https://github.com/openvpi/DiffSinger/releases/tag/v1.4.1) which produces better result. Before using, please [download the model](https://github.com/xunmengshe/OpenUtau/releases/download/0.0.0.0/rhythmizer_zh_opencpop_strict.dsvocoder) and drag it into OpenUtau to install.
+- ENUNU X is located in General category. It is based on the NNSVS timing model. It supports any language supported by ENUNU/NNSVS. [Usage](https://github.com/oxygen-dioxide/nnsvs-onnx/wiki/Usage)
+- ENUNU X EN is located in EN category. It is based on the NNSVS timing model. It supports English voicebanks using CMUDict and is compatible with the EN VCCV phonemizer. [Usage](https://github.com/oxygen-dioxide/nnsvs-onnx/wiki/Usage)
