@@ -1,9 +1,9 @@
 ## Precautions
-1. Currently Diffsinger only supports Mandarin Chinese voicebanks. More languages are in development.
-2. OpenUtau for Diffsinger is still in development and testing. The official version of OpenUtau doesn't support Diffsinger. If OpenUtau shows a update dialog, please **don't update**. You will be able to download the updated OpenUtau for Diffsinger in this forked repo.
-3. The package format for Diffsinger voicebanks and vocoders may change in the future and break the compatibility. Please **don't redistribute** the software, vocoder and voicebank.
-4. All the text files are encoded in utf-8. If you don't know what it is, please use English letters and digits only.
-5. You can only use English letters and digits as file names and folder names.
+1. OpenUtau for Diffsinger is still in development and testing. The official version of OpenUtau doesn't support Diffsinger. If OpenUtau shows a update dialog, please **don't update**. You will be able to download the updated OpenUtau for Diffsinger in this forked repo.
+2. The package format for Diffsinger voicebanks and vocoders may change in the future and break the compatibility. Please **don't redistribute** the software, vocoder and voicebank.
+3. All the text files are encoded in utf-8. If you don't know what it is, please use English letters and digits only.
+4. You can only use English letters and digits as file names and folder names.
+5. If you have run into a bug, feel free to [provide feedback](https://github.com/xunmengshe/OpenUtau/issues/new?assignees=&labels=&template=bug-report.yml). It's suggested to provide a full snapshot of your OpenUtau window, your ustx file and OpenUtau log file.
 
 ## Usage
 1. Download [OpenUtau for Diffsinger](https://github.com/xunmengshe/OpenUtau/releases). Choose the file with "DiffsingerPack" in its name (which is bundled with vocoder). Extract and run OpenUtau.exe. 
