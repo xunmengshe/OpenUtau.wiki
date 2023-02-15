@@ -15,7 +15,10 @@
 4. Input lyrics in hanzi or pinyin. Use `+` for slur notes. Use `AP` for breath.
 
 ### Notes
-- Supported expressions: PITD (pitch curve), DYN (volume curve)
+- Supported expressions
+  - PITD (pitch curve)
+  - DYN (volume curve)
+  - GENC (gender curve, need voicebank's support. See [here](https://github.com/openvpi/DiffSinger/releases/tag/v1.6.0#Overview) for details)
 - Pre-render is on by default. If your OpenUtau lags, you can turn pre-render off in preferences.
 - Preferences related to Diffsinger:
   - Diffsinger Rendering speedup is 50 times by default. A smaller speedup may improve the quality of audio, but slow down the rendering.
