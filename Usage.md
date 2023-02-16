@@ -2,7 +2,7 @@
 * OpenUtau for Diffsinger is still in development and testing. The official version of OpenUtau doesn't support Diffsinger. If OpenUtau shows a update dialog, please **don't update**. You will be able to download the updated OpenUtau for Diffsinger in this forked repo.
 * The package format for Diffsinger voicebanks and vocoders may change in the future and break the compatibility. Please **don't redistribute** the software, vocoder and voicebank.
 * All the text files are encoded in utf-8. If you don't know what it is, please use English letters and digits only.
-* You can only use English letters and digits as file names and folder names.
+* You can only use English letters and digits for file names and folder names.
 * If you have run into a bug, feel free to [provide feedback](https://github.com/xunmengshe/OpenUtau/issues/new?assignees=&labels=&template=bug-report.yml). It's suggested to provide a full snapshot of your OpenUtau window, your ustx file and OpenUtau log file.
 
 ### Developer notices
@@ -31,3 +31,76 @@ OpenUtau for Diffsinger has 4 phonemizers for Diffsinger:
 - DIFFS RHY located in ZH category. It is based on the [Diffsinger rhythmizer timing model](https://github.com/openvpi/DiffSinger/releases/tag/v1.4.1) which produces better result. Before using, please [download the model](https://github.com/xunmengshe/OpenUtau/releases/download/0.0.0.0/rhythmizer_zh_opencpop_strict.dsvocoder) and drag it into OpenUtau to install.
 - ENUNU X is located in General category. It is based on the NNSVS timing model. It supports any language supported by ENUNU/NNSVS. [Usage](https://github.com/oxygen-dioxide/nnsvs-onnx/wiki/Usage)
 - ENUNU X EN is located in EN category. It is based on the NNSVS timing model. It supports English voicebanks using CMUDict and is compatible with the EN VCCV phonemizer. [Usage](https://github.com/oxygen-dioxide/nnsvs-onnx/wiki/Usage)
+
+## Brief voicebank packaging guide
+**Note: After packaging your voicebank, please try it on your PC to ensure it correctly installs and runs before sharing it to other users.**
+
+1. Download an existing voicebank of your language and decompress
+2. Replace the .onnx model file with your voicebank onnx file. For how to convert your voicebank to onnx format, see [Diffsinger documentation](https://github.com/openvpi/DiffSinger/blob/refactor/docs/README-SVS-onnx.md)
+  - For multi-speaker models, you can export each speaker as an onnx file.
+3. Open character.txt with Notepad. Edit the first line `name=xxx` to the name of your voicebank. (Encoding of text files should always be UTF-8. If you don't know what it is, please use English letters and digits only.)
+4. Select all the files in the folder and compress them into a zip archive.
+
+## Detailed voicebank packaging format specification
+### voicebank packaging
+Voicebanks are located at the Singers folder under OpenUtau's directory.
+```
+OpenUtau.exe
+Singers
+└─mysinger            
+  ├─character.txt     #Basic information of your voicebank
+  ├─character.yaml    #Voicebank information for OpenUTAU
+  ├─dsconfig.yaml     #Voicebank information for Diffsinger renderer
+  ├─phonemes.txt      #phonemes list, auto generated when exporting your model to onnx
+  ├─acoustic.onnx     #acoustic model in onnx format
+  ├─dsdict.txt        #dictionary used to train your voicebank
+  └─enunux            #A folder containing all the files needed by ENUNU X phonemizer. See https://github.com/oxygen-dioxide/nnsvs-onnx/wiki/Usage for detail
+```
+#### character.txt
+Only the first line "name" is necessary. All the other lines are optional.
+```
+ini
+name= Name of your voicebank
+image= Voicebank logo (if used, please pack the logo .png or .bmp file into your voicebank)
+author= Voicebank author
+voice= Voice provider
+web= Official website of your voicebank
+```
+Example：
+```ini
+name=Zhibin Diffsinger
+image=zhibin.png
+author=Chisong
+voice=Chisong
+web=http://zhibin.club/
+```
+#### character.yaml
+Don't manually edit this file
+```yaml
+text_file_encoding: utf-8
+portrait_opacity: 0.67
+default_phonemizer: OpenUtau.Plugin.Builtin.EnunuOnnxPhonemizer
+```
+#### dsconfig.yaml
+
+**（Note: dsconfig.yaml isn't the config file used in voicebank training. Please follow the format below）**：
+```yaml
+phonemes: phonemes.txt    
+acoustic: acoustic.onnx   
+vocoder: nsf_hifigan      #Vocoder package name used by your voicebank
+
+# Gender parameter related configs. See https://github.com/openvpi/DiffSinger/releases/tag/v1.6.0
+# This part is needed only when your voicebank is exported with --expose_gender
+# You can copy thie part from your training config
+augmentation_args:
+  random_pitch_shifting:
+    range: [-5., 5.]
+    scale: 2.0
+use_key_shift_embed: true
+```
+## FAQ
+### How is the future of thie project? Will it be merged into the official OpenUtau releases?
+
+There are plans to merge DiffSinger into the official OpenUtau releases. However, both Diffsinger and this repo are experimental and in active development, and APIs may change in the future. So it is being developed separately.
+
+Updates of OpenUtau will be synced to the diffsinger fork, so that diffsinger users can enjoy the latest features from the OpenUtau community.
