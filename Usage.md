@@ -38,8 +38,9 @@ OpenUtau for Diffsinger has 4 phonemizers for Diffsinger:
 1. Download an existing voicebank of your language and decompress
 2. Replace the .onnx model file with your voicebank onnx file. For how to convert your voicebank to onnx format, see [Diffsinger documentation](https://github.com/openvpi/DiffSinger/blob/refactor/docs/README-SVS-onnx.md)
   - For multi-speaker models, you can export each speaker as an onnx file.
-3. Open character.txt with Notepad. Edit the first line `name=xxx` to the name of your voicebank. (Encoding of text files should always be UTF-8. If you don't know what it is, please use English letters and digits only.)
-4. Select all the files in the folder and compress them into a zip archive.
+3. For non-Chinese voicebanks, replace the enunux folder with your enunux timing model. For how to convert your enunu timing model to enunux format, see [enunux documentation](https://github.com/oxygen-dioxide/nnsvs-onnx/wiki/Usage)
+4. Open character.txt with Notepad. Edit the first line `name=xxx` to the name of your voicebank. (Encoding of text files should always be UTF-8. If you don't know what it is, please use English letters and digits only.)
+5. Select all the files in the folder and compress them into a zip archive.
 
 ## Detailed voicebank packaging format specification
 ### voicebank packaging
