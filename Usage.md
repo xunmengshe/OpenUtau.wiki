@@ -59,8 +59,7 @@ Singers
 ```
 #### character.txt
 Only the first line "name" is necessary. All the other lines are optional.
-```
-ini
+```ini
 name= Name of your voicebank
 image= Voicebank logo (if used, please pack the logo .png or .bmp file into your voicebank)
 author= Voicebank author
