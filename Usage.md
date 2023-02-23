@@ -98,6 +98,17 @@ augmentation_args:
     scale: 2.0
 use_key_shift_embed: true
 ```
+
+## Advanced Features
+### Export DiffSinger Script (.ds)
+DiffSinger script (.ds) is the input file for DiffSinger command line inference. If you are a voicebank developer, you can preview your voicebank during training with DiffSinger Script.
+
+Notice: DiffSinger script only contains phoneme and parameters. It can't be edited or converted to singing synthesis project formats. Ds files may be incompatible across diffsinger versions or training config. If you want to share your work, please share .ustx file instead.
+
+How to export diffsinger script
+- Choose the appropriate phonemizer and ensure the project plays correctly in OpenUtau for DiffSinger. If you need to export the "gender" expression, please select a voicebank that supports gender and is trained with the same config with your voicebank.
+- Click "File → Export Project → Export DiffSinger Script"
+
 ## FAQ
 ### How is the future of thie project? Will it be merged into the official OpenUtau releases?
 
