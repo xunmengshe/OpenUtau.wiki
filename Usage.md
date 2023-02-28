@@ -14,11 +14,21 @@
 3. Choose the singer you installed.
 4. Input lyrics in hanzi or pinyin. Use `+` for slur notes. Use `AP` for breath.
 
-### Notes
-- Supported expressions
+
+### Expressions
+Here are the expressions supported by DiffSinger:
   - PITD (pitch curve)
   - DYN (volume curve)
-  - GENC (gender curve, need voicebank's support. See [here](https://github.com/openvpi/DiffSinger/releases/tag/v1.6.0#Overview) for details)
+  - GENC (gender curve, need voicebank's support. See [here](https://github.com/openvpi/DiffSinger/releases/tag/v1.6.0#Overview) for details. The default range -100\~+100 equals to shifting the formant by +12\~-12 semitones.)
+  - VELC (velocity curve, need voicebank's support. See [here](https://github.com/openvpi/DiffSinger/releases/tag/v1.6.0#Overview) for details. This expression will affect the speed of the head and tail of the vowels. Every increase of 100 in this expression will multiply the speed by 2.)
+
+VELC is a custom expression defined by DiffSinger and isn't included in new projects. To add this expression into your project, click “Expreeions → Add all expressions suggested by renderers”
+
+You can also adjust the range of each expressions in this menu.
+
+<img width="453" alt="image" src="https://user-images.githubusercontent.com/54425948/221748809-ae6553d7-4a6b-4ec6-8c62-ea6fefb21f10.png">
+ 
+### Notes
 - Pre-render is on by default. If your OpenUtau lags, you can turn pre-render off in preferences.
 - Preferences related to Diffsinger:
   - Diffsinger Rendering speedup is 50 times by default. A smaller speedup may improve the quality of audio, but slow down the rendering.
@@ -89,14 +99,23 @@ phonemes: phonemes.txt
 acoustic: acoustic.onnx   
 vocoder: nsf_hifigan      #Vocoder package name used by your voicebank
 
-# Gender parameter related configs. See https://github.com/openvpi/DiffSinger/releases/tag/v1.6.0
-# This part is needed only when your voicebank is exported with --expose_gender
-# You can copy thie part from your training config
+# Expressions related configs. You can copy thie part from your training config
+
+# random_pitch_shifting and use_key_shift_embed are related to gender expression. See https://github.com/openvpi/DiffSinger/releases/tag/v1.6.0
+# This part is needed only when your voicebank is exported with --expose_gender . 
+
+# random_time_stretching and use_speed_embed are related to velocity expression. See https://github.com/openvpi/DiffSinger/releases/tag/v1.7.0
+# This part is needed only when your voicebank is exported with --expose_velocity . 
 augmentation_args:
   random_pitch_shifting:
     range: [-5., 5.]
-    scale: 2.0
+    scale: 1.5
+  random_time_stretching:
+    domain: log
+    range: [0.5, 2.0]
+    scale: 1.5
 use_key_shift_embed: true
+use_speed_embed: true
 ```
 
 ## Advanced Features
