@@ -12,7 +12,8 @@
   - For multi-speaker models, you can export each speaker as an onnx file.
 3. For non-Chinese voicebanks, replace the enunux folder with your enunux timing model. For how to convert your enunu timing model to enunux format, see [enunux documentation](https://github.com/oxygen-dioxide/nnsvs-onnx/wiki/Usage)
 4. Open character.txt with Notepad. Edit the first line `name=xxx` to the name of your voicebank. (Encoding of text files should always be UTF-8. If you don't know what it is, please use English letters and digits only.)
-5. Select all the files in the folder and compress them into a zip archive.
+5. If your voicebank supports GENC or VELC expressions, please edit dsconfig.yaml like [this](#dsconfigyaml)
+6. Select all the files in the folder and compress them into a zip archive.
 
 ## Detailed voicebank packaging format specification
 ### voicebank packaging
