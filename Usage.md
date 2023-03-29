@@ -1,16 +1,19 @@
 ## Precautions
 * OpenUtau for Diffsinger is still in development and testing. The official version of OpenUtau doesn't support Diffsinger. If OpenUtau shows a update dialog, please **don't update**. You will be able to download the updated OpenUtau for Diffsinger in this forked repo.
-* If you have run into a bug, feel free to [provide feedback](https://github.com/xunmengshe/OpenUtau/issues/new?assignees=&labels=&template=bug-report.yml). It's suggested to provide a full snapshot of your OpenUtau window, your ustx file and OpenUtau log file.
+* If you run into a bug, feel free to [provide feedback](https://github.com/xunmengshe/OpenUtau/issues/new?assignees=&labels=&template=bug-report.yml). It's suggested to provide a full snapshot of your OpenUtau window, your ustx file and OpenUtau log file.
 
 ### Developer notices
 * Please DON'T create pull requests towards this repo. This repo is for building and releasing only. If you want to add new features to OpenUtau for Diffsinger, please fork [oxygen-dioxide/OpenUtau](https://github.com/oxygen-dioxide/OpenUtau). Diffsinger renderer is being developed in [diffsinger](https://github.com/oxygen-dioxide/OpenUtau/tree/diffsinger) branch. ENUNU X phonemizer is being developed in [nnsvs-onnx](https://github.com/oxygen-dioxide/OpenUtau/tree/nnsvs-onnx) branch.
 
 ## Usage
-1. Download [OpenUtau for Diffsinger](https://github.com/xunmengshe/OpenUtau/releases). Choose the file with "DiffsingerPack" in its name (which is bundled with vocoder). Extract and run OpenUtau.exe. 
+1. Download [OpenUtau for Diffsinger](https://github.com/xunmengshe/OpenUtau/releases). 
+- Windows: Download OpenUtau-win-<version>-DiffsingerPack.zip (which is bundled with vocoder). Extract and run OpenUtau.exe. 
+- MacOS: Download OpenUtau-osx-<version>.zip , launch OpenUtau, and drag [vocoder](https://github.com/xunmengshe/OpenUtau/releases/download/0.0.0.0/nsf_hifigan.dsvocoder) into OpenUtau window to install.
 2. Download a voicebank. Drag it into OpenUtau to install.
 3. Choose the singer you installed.
-4. Input lyrics in hanzi or pinyin. Use `+` for slur notes. Use `AP` for breath.
+4. Input lyrics. Use `+` for slur notes. Use `AP` for breath.
 
+See [OpenUtau documentation](https://github.com/stakira/OpenUtau/wiki/Getting-Started#tracks) for detailed guide.
 
 ### Expressions
 Here are the expressions supported by DiffSinger:
@@ -21,7 +24,7 @@ Here are the expressions supported by DiffSinger:
 
 VELC is a custom expression defined by DiffSinger and isn't included in new projects. To add this expression into your project, click “Expreeions → Add all expressions suggested by renderers”
 
-You can also adjust the range of each expressions in this menu.
+You can also adjust the range of each expression in this menu.
 
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/54425948/221748809-ae6553d7-4a6b-4ec6-8c62-ea6fefb21f10.png">
  
@@ -29,7 +32,7 @@ You can also adjust the range of each expressions in this menu.
 - Pre-render is on by default. If your OpenUtau lags, you can turn pre-render off in preferences.
 - Preferences related to Diffsinger:
   - Diffsinger Rendering speedup is 50 times by default. A smaller speedup may improve the quality of audio, but slow down the rendering.
-  - If you have a discrete graphics card, you can use DirectML to make rendering faster. Please set "Machine Learning Runner" to "directml", choose your discrete graphics card in "GPU" menu, and **restart your OpenUtau**.
+  - If you use Windows and have a discrete graphics card, you can use DirectML to make rendering faster. Please set "Machine Learning Runner" to "directml", choose your discrete graphics card in "GPU" menu, and **restart your OpenUtau**.
 <img src="https://user-images.githubusercontent.com/54425948/212444421-ad399723-d2ba-4e0e-9341-3aa40f502304.png" width="400"/>
 
 ### Phonemizers
