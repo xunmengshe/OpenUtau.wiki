@@ -43,6 +43,11 @@ OpenUtau for Diffsinger has 4 phonemizers for Diffsinger:
 - ENUNU X EN is located in EN category. It is based on the NNSVS timing model. It supports English voicebanks using CMUDict and is compatible with the EN VCCV phonemizer. [Usage](https://github.com/oxygen-dioxide/nnsvs-onnx/wiki/Usage)
 
 ## FAQ
+### What is the relationship between DiffSinger and Diff-SVC? Can I use Diff-SVC models on DiffSinger?
+Though they have similar names, DiffSinger has nothing to do with Diff-SVC. DiffSinger is a singing voice synthesis (SVC) software that takes sheet music input and produce singing voice. Diff-SVC is a vocal changer. Both their names start with "diff" because they are based on diffusion model. 
+
+DiffSinger doesn't support Diff-SVC models. You can train a DiffSinger model separately with the original audio data.
+
 ### How is the future of thie project? Will it be merged into the official OpenUtau releases?
 
 There are plans to merge DiffSinger into the official OpenUtau releases. However, both Diffsinger and this repo are experimental and in active development, and APIs may change in the future. So it is being developed separately.
