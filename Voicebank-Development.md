@@ -53,6 +53,7 @@ Don't manually edit this file
 text_file_encoding: utf-8
 portrait_opacity: 0.67
 default_phonemizer: OpenUtau.Plugin.Builtin.EnunuOnnxPhonemizer
+singer_type: diffsinger
 ```
 #### dsconfig.yaml
 
