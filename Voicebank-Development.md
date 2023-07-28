@@ -52,7 +52,7 @@ Don't manually edit this file
 ```yaml
 text_file_encoding: utf-8
 portrait_opacity: 0.67
-default_phonemizer: OpenUtau.Plugin.Builtin.EnunuOnnxPhonemizer
+default_phonemizer: OpenUtau.Core.DiffSinger.DiffSingerPhonemizer
 singer_type: diffsinger
 ```
 
