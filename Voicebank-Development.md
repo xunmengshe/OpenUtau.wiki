@@ -4,33 +4,32 @@
 * You can only use English letters and digits for file names and folder names.
 * If you have run into a bug, feel free to [provide feedback](https://github.com/xunmengshe/OpenUtau/issues/new?assignees=&labels=&template=bug-report.yml). It's suggested to provide a full snapshot of your OpenUtau window, your ustx file and OpenUtau log file.
 
-## Brief voicebank packaging guide
-**Note: After packaging your voicebank, please try it on your PC to ensure it correctly installs and runs before sharing it to other users.**
-
-1. Download an existing voicebank of your language and decompress
-2. Replace the .onnx model file with your voicebank onnx file. For how to convert your voicebank to onnx format, see [Diffsinger documentation](https://github.com/openvpi/DiffSinger/blob/refactor/docs/README-SVS-onnx.md)
-  - For multi-speaker models, you can export each speaker as an onnx file.
-3. For non-Chinese voicebanks, replace the enunux folder with your enunux timing model. For how to convert your enunu timing model to enunux format, see [enunux documentation](https://github.com/oxygen-dioxide/nnsvs-onnx/wiki/Usage)
-4. Open character.txt with Notepad. Edit the first line `name=xxx` to the name of your voicebank. (Encoding of text files should always be UTF-8. If you don't know what it is, please use English letters and digits only.)
-5. If your voicebank supports GENC or VELC expressions, please edit dsconfig.yaml like [this](#dsconfigyaml)
-6. Select all the files in the folder and compress them into a zip archive.
-
-## Detailed voicebank packaging format specification
-### voicebank packaging
+## voicebank packaging
 Voicebanks are located at the Singers folder under OpenUtau's directory.
 ```
 OpenUtau.exe
 Singers
-└─mysinger            
+└─mysinger     
+  ├─dsdur             #Diffsinger timing model folder
+  | ├─dur.onnx        #duration model, onnx
+  | ├─linguistic.onnx #linguistic encoder model, onnx
+  | ├─dsconfig.yaml   
+  | ├─dsdict.yaml     #OpenUtau yaml dictionary
+  | └─phonemes.txt    #phoneme list, auto generated when exporting your model to onnx
+  ├─dspitch           #Diffsinger pitch model folder (optional)
+  | ├─pitch.onnx      #pitch model, onnx
+  | ├─linguistic.onnx #linguistic encoder model, onnx
+  | ├─dsconfig.yaml   
+  | ├─dsdict.yaml     #OpenUtau yaml格式词典
+  | └─phonemes.txt    #phoneme list       
   ├─character.txt     #Basic information of your voicebank
   ├─character.yaml    #Voicebank information for OpenUTAU
   ├─dsconfig.yaml     #Voicebank information for Diffsinger renderer
   ├─phonemes.txt      #phonemes list, auto generated when exporting your model to onnx
-  ├─acoustic.onnx     #acoustic model in onnx format
-  ├─dsdict.txt        #dictionary used to train your voicebank
-  └─enunux            #A folder containing all the files needed by ENUNU X phonemizer. See https://github.com/oxygen-dioxide/nnsvs-onnx/wiki/Usage for detail
+  └─acoustic.onnx     #acoustic model in onnx format
 ```
-#### character.txt
+
+### character.txt
 Only the first line "name" is necessary. All the other lines are optional.
 ```ini
 name= Name of your voicebank
@@ -47,7 +46,8 @@ author=Chisong
 voice=Chisong
 web=http://zhibin.club/
 ```
-#### character.yaml
+
+### character.yaml
 Don't manually edit this file
 ```yaml
 text_file_encoding: utf-8
@@ -55,8 +55,8 @@ portrait_opacity: 0.67
 default_phonemizer: OpenUtau.Plugin.Builtin.EnunuOnnxPhonemizer
 singer_type: diffsinger
 ```
-#### dsconfig.yaml
 
+### dsconfig.yaml
 **（Note: dsconfig.yaml isn't the config file used in voicebank training. Please follow the format below）**：
 ```yaml
 phonemes: phonemes.txt    
@@ -80,6 +80,66 @@ augmentation_args:
     scale: 1.5
 use_key_shift_embed: true
 use_speed_embed: true
+```
+
+## duration model
+Create a subfolder named "dsdur" under your voicebank folder containing these files:
+
+- linguistic.onnx, dur.onnx, phonemes.txt are exported from python code. **Note that you can't mix linguistic.onnx and dur.onnx from different voicebanks. You can only copy the whole dsdur folder.**
+
+### dsdict.yaml
+dsdict.yaml is openutau .yaml dictionary.
+
+You can use [dict-to-opu.py](https://github.com/oxygen-dioxide/diffsinger-tools/blob/main/dict-to-opu.py) to convert your diffsinger dictionary to openutau yaml dictionary. Note that the phoneme type guessing doesn't apply to multi-syllable languages like English. Please correct the types for each phoneme manually. usage: `python dict-to-opu.py <input> <output>`
+
+```yaml
+# symbols part: type of each phoneme.
+# type can be vowel, stop, affricate, aspirate, liquid, nasal, fricative and semivowel, but OpenUTAU only cares whether a phoneme is a vowel or not.
+symbols:
+- symbol: SP
+  type: vowel
+- symbol: AP
+  type: vowel
+- symbol: a
+  type: vowel
+- symbol: h
+  type: fricative
+
+# entries: grapheme to phonemes dictionary
+- grapheme: SP
+  phonemes: [SP]
+- grapheme: AP
+  phonemes: [AP]
+- grapheme: a
+  phonemes: [a]
+- grapheme: ha
+  phonemes: [h, a]
+```
+
+### dsconfig.yaml
+```
+phonemes: phonemes.txt      #phoneme list
+linguistic: linguistic.onnx #linguistic model
+dur: dur.onnx               #duration model
+hop_size: 512
+sample_rate: 44100
+predict_dur: true
+```
+
+## pitch model (optional)
+Create a subfolder named "dspitch" under your voicebank folder containing these files:
+
+- linguistic.onnx, pitch.onnx, phonemes.txt are exported from python code. **Note that you can't mix linguistic.onnx and pitch.onnx from different voicebanks. You can only copy the whole dspitch folder.**
+- use the same dsdict.yaml for pitch model and duration model 
+
+### dsconfig.yaml
+```
+phonemes: phonemes.txt      #phoneme list
+linguistic: linguistic.onnx #linguistic model
+pitch: pitch.onnx               #pitch model
+hop_size: 512
+sample_rate: 44100
+predict_dur: true
 ```
 
 ## Export DiffSinger Script (.ds)
