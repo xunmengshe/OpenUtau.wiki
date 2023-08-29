@@ -86,6 +86,9 @@ augmentation_args:
     scale: 1.5
 use_key_shift_embed: true
 use_speed_embed: true
+
+use_energy_embed: true       # This line is needed if your voicebank supports energy expression
+use_breathiness_embed: true  # This line is needed if your voicebank supports breathiness expression
 ```
 
 ## duration model
