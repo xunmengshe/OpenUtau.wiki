@@ -20,8 +20,14 @@ Singers
   | ├─pitch.onnx      #pitch model, onnx
   | ├─linguistic.onnx #linguistic encoder model, onnx
   | ├─dsconfig.yaml   
-  | ├─dsdict.yaml     #OpenUtau yaml格式词典
+  | ├─dsdict.yaml     #OpenUtau yaml dictionary
   | └─phonemes.txt    #phoneme list       
+  ├─dsvariance        #Variance (energy and breathiness) model folder
+  | ├─variance.onnx   #Variance model, onnx
+  | ├─linguistic.onnx #linguistic encoder model, onnx
+  | ├─dsconfig.yaml   
+  | ├─dsdict.yaml     #OpenUtau yaml dictionary
+  | └─phonemes.txt    #phoneme list
   ├─character.txt     #Basic information of your voicebank
   ├─character.yaml    #Voicebank information for OpenUTAU
   ├─dsconfig.yaml     #Voicebank information for Diffsinger renderer
@@ -117,7 +123,7 @@ symbols:
 ```
 
 ### dsconfig.yaml
-```
+```yaml
 phonemes: phonemes.txt      #phoneme list
 linguistic: linguistic.onnx #linguistic model
 dur: dur.onnx               #duration model
@@ -133,13 +139,28 @@ Create a subfolder named "dspitch" under your voicebank folder containing these 
 - use the same dsdict.yaml for pitch model and duration model 
 
 ### dsconfig.yaml
-```
+```yaml
 phonemes: phonemes.txt      #phoneme list
 linguistic: linguistic.onnx #linguistic model
 pitch: pitch.onnx               #pitch model
 hop_size: 512
 sample_rate: 44100
 predict_dur: true
+```
+
+## variance model
+If your voicebank support energy (ENE) or breathiness (BREC) expression, please include a variance model in your voicebank.
+
+Create a subfolder named "dsvariance" under your voicebank folder containing these files:
+
+- linguistic.onnx, variance.onnx, phonemes.txt are exported from python code. **Note that you can't mix linguistic.onnx and variance.onnx from different voicebanks. You can only copy the whole dspitch folder.**
+- use the same dsdict.yaml
+
+### dsconfig.yaml
+```yaml
+linguistic: linguistic.onnx
+variance: variance.onnx
+phonemes: phonemes.txt
 ```
 
 ## Export DiffSinger Script (.ds)
