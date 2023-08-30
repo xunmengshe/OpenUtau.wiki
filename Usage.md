@@ -46,7 +46,6 @@ In most cases you don't need to manually choose phonemizer. OpenUtau will choose
 - ENUNU X EN is located in EN category. It is based on the NNSVS timing model. It supports English voicebanks using CMUDict and is compatible with the EN VCCV phonemizer. [Usage](https://github.com/oxygen-dioxide/nnsvs-onnx/wiki/Usage)
 
 ## Current Limitations
-- Energy and Breathiness curves are not supported
 - Multi-speaker timing and pitch models are not supported
 
 ## FAQ
