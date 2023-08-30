@@ -56,6 +56,6 @@ DiffSinger doesn't support Diff-SVC models. You can train a DiffSinger model sep
 
 ### How is the future of thie project? Will it be merged into the official OpenUtau releases?
 
-There are plans to merge DiffSinger into the official OpenUtau releases. However, both Diffsinger and this repo are experimental and in active development, and APIs may change in the future. So it is being developed separately.
+I plan to merge DiffSinger into the official OpenUtau releases. However, both Diffsinger and this repo are experimental and in active development, and APIs may change in the future. So it is being developed separately.
 
 Updates of OpenUtau will be synced to the diffsinger fork, so that diffsinger users can enjoy the latest features from the OpenUtau community.
