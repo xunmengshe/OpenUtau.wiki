@@ -145,7 +145,7 @@ Create a subfolder named "dspitch" under your voicebank folder containing these 
 ```yaml
 phonemes: phonemes.txt      #phoneme list
 linguistic: linguistic.onnx #linguistic model
-pitch: pitch.onnx               #pitch model
+pitch: pitch.onnx           #pitch model
 hop_size: 512
 sample_rate: 44100
 predict_dur: true
@@ -164,6 +164,9 @@ Create a subfolder named "dsvariance" under your voicebank folder containing the
 linguistic: linguistic.onnx
 variance: variance.onnx
 phonemes: phonemes.txt
+hop_size: 512
+sample_rate: 44100
+predict_dur: true
 ```
 
 ## Export DiffSinger Script (.ds)
