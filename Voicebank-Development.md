@@ -89,6 +89,10 @@ use_speed_embed: true
 
 use_energy_embed: true       # This line is needed if your voicebank supports energy expression
 use_breathiness_embed: true  # This line is needed if your voicebank supports breathiness expression
+
+# These 2 lines are needed if your voicebank uses shallow diffusion
+use_shallow_diffusion: true
+max_depth: 1000 # K_step when training the voicebank
 ```
 
 ## duration model
