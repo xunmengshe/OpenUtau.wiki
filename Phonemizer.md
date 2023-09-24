@@ -25,7 +25,7 @@ To support DiffSinger Variance phonemizers, you need to create a folder named `d
 - Dictionary files
 
 ### dsconfig.yaml
-``yaml
+```yaml
 phonemes: phonemes.txt      # phoneme list
 linguistic: linguistic.onnx # language encoder models
 dur: dur.onnx               # phoneme duration model
