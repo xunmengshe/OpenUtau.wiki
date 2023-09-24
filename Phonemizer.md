@@ -37,7 +37,7 @@ predict_dur: true           # predict_dur during training
 ### Dictionary file
 OpenUtau yaml dictionary includes word to phoneme dictionary and type of each phoneme. The reason for using this dictionary format is that OpenUtau needs information about whether each phoneme is a vowel or a consonant to split syllables in order to support multisyllabic languages.
 
-Use [dict-to-opu.py](https://github.com/oxygen-dioxide/diffsinger-tools/blob/main/dict-to-opu.py) to convert your diffsinger dictionary to openutau yaml dictionary. This converter will guess the type of each phoneme, but the result is only good for two-part dicaionary like Chinese and Japanese. For the other languages, the `entries` part is correct, but you should manually check the type of each phoneme in `symbol` part.
+Use [dict-to-opu.py](https://github.com/oxygen-dioxide/diffsinger-tools/blob/main/dict-to-opu.py) to convert your diffsinger dictionary to openutau yaml dictionary. This converter will guess the type of each phoneme, but the result is only good for two-part dicaionary like Chinese and Japanese. For the other languages, the `entries` part is correct, but you should manually check the type of each phoneme in the `symbols` part.
 
 The dictionary format is as follows:
 ```yaml
