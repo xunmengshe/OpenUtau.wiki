@@ -153,6 +153,7 @@ pitch: pitch.onnx           #pitch model
 hop_size: 512
 sample_rate: 44100
 predict_dur: true
+use_expr: true              #Include this line if your pitch model supports pitch expressiveness (PEXP)
 ```
 
 ## variance model
