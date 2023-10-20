@@ -8,7 +8,7 @@
 ## Usage
 1. Download [OpenUtau for Diffsinger](https://github.com/xunmengshe/OpenUtau/releases). 
 - Windows: Download OpenUtau-win-\<version\>-DiffsingerPack.zip (which is bundled with vocoder). Extract and run OpenUtau.exe. 
-- MacOS: Download OpenUtau-osx-\<version\>.zip , launch OpenUtau, and drag [vocoder](https://github.com/xunmengshe/OpenUtau/releases/download/0.0.0.0/nsf_hifigan.dsvocoder) into OpenUtau window to install.
+- MacOS: Download OpenUtau-osx-\<version\>.zip , launch OpenUtau, and drag [vocoder](https://github.com/xunmengshe/OpenUtau/releases/download/0.0.0.0/nsf_hifigan.oudep) into OpenUtau window to install.
 2. Download a voicebank. Drag it into OpenUtau to install.
 3. Choose the singer you installed.
 4. Input lyrics. Use `+` for slur notes. Use `AP` for breath.
