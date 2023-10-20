@@ -1,9 +1,8 @@
 ## Precautions
-* OpenUtau for Diffsinger is still in development and testing. The official version of OpenUtau doesn't support Diffsinger. If OpenUtau shows a update dialog, please **don't update**. You will be able to download the updated OpenUtau for Diffsinger in this forked repo.
 * If you run into a bug, feel free to [provide feedback](https://github.com/xunmengshe/OpenUtau/issues/new?assignees=&labels=&template=bug-report.yml). It's suggested to provide a full snapshot of your OpenUtau window, your ustx file and OpenUtau log file.
 
 ### Developer notices
-* Please DON'T create pull requests towards this repo. This repo is for building and releasing only. If you want to add new features to OpenUtau for Diffsinger, please fork [oxygen-dioxide/OpenUtau](https://github.com/oxygen-dioxide/OpenUtau). Diffsinger renderer is being developed in [diffsinger](https://github.com/oxygen-dioxide/OpenUtau/tree/diffsinger) branch. ENUNU X phonemizer is being developed in [nnsvs-onnx](https://github.com/oxygen-dioxide/OpenUtau/tree/nnsvs-onnx) branch.
+* Please DON'T create pull requests towards this repo. This repo is for building and releasing only. If you want to add new features to OpenUtau for Diffsinger, please fork [oxygen-dioxide/OpenUtau](https://github.com/oxygen-dioxide/OpenUtau). Diffsinger renderer is being developed in [diffsinger](https://github.com/oxygen-dioxide/OpenUtau/tree/diffsinger) branch.
 
 ## Usage
 1. Download [OpenUtau for Diffsinger](https://github.com/xunmengshe/OpenUtau/releases). 
