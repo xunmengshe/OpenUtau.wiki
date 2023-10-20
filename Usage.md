@@ -39,13 +39,9 @@ OpenUtau for Diffsinger has 5 phonemizers for Diffsinger
 
 In most cases you don't need to manually choose phonemizer. OpenUtau will choose the phonemizer suitable for your voicebank automatically.
 - DIFFS is located in General category. It is based on the latest Diffsinger Variance model. It supports custom languages.
-- DIFFS ZH is located in ZH category. It is based on the built-in Vogen timing model. 
 - DIFFS RHY located in ZH category. It is based on the [Diffsinger rhythmizer timing model](https://github.com/openvpi/DiffSinger/releases/tag/v1.4.1) which produces better result. Before using, please [download the model](https://github.com/xunmengshe/OpenUtau/releases/download/0.0.0.0/rhythmizer_zh_opencpop_strict.dsvocoder) and drag it into OpenUtau to install.
 - ENUNU X is located in General category. It is based on the NNSVS timing model. It supports any language supported by ENUNU/NNSVS. [Usage](https://github.com/oxygen-dioxide/nnsvs-onnx/wiki/Usage)
 - ENUNU X EN is located in EN category. It is based on the NNSVS timing model. It supports English voicebanks using CMUDict and is compatible with the EN VCCV phonemizer. [Usage](https://github.com/oxygen-dioxide/nnsvs-onnx/wiki/Usage)
-
-## Current Limitations
-- Multi-speaker timing and pitch models are not supported
 
 ## FAQ
 ### What is the relationship between DiffSinger and Diff-SVC? Can I use Diff-SVC models on DiffSinger?
@@ -53,8 +49,5 @@ Though they have similar names, DiffSinger has nothing to do with Diff-SVC. Diff
 
 DiffSinger doesn't support Diff-SVC models. You can train a DiffSinger model separately with the original audio data.
 
-### How is the future of thie project? Will it be merged into the official OpenUtau releases?
-
-I plan to merge DiffSinger into the official OpenUtau releases. However, both Diffsinger and this repo are experimental and in active development, and APIs may change in the future. So it is being developed separately.
-
-Updates of OpenUtau will be synced to the diffsinger fork, so that diffsinger users can enjoy the latest features from the OpenUtau community.
+### How is the future of thie project?
+The official build of OpenUtau supports diffsinger now. This repo will continue to exist to provide "DiffsingerPack" build. New features will also be tested here.
