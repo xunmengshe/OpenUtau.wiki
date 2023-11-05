@@ -56,7 +56,7 @@ symbols:
 # entries part: dictionary from words to phonemes.
 - grapheme: SP
    phonemes: [SP]
-- grapheme:AP
+- grapheme: AP
    phonemes: [AP]
 - grapheme: a
    phones: [a]
