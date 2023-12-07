@@ -22,12 +22,15 @@ Singers
   | ├─dsconfig.yaml   
   | ├─dsdict.yaml     #OpenUtau yaml dictionary
   | └─phonemes.txt    #phoneme list       
-  ├─dsvariance        #Variance (energy and breathiness) model folder
+  ├─dsvariance        #Variance (energy and breathiness) model folder (optional)
   | ├─variance.onnx   #Variance model, onnx
   | ├─linguistic.onnx #linguistic encoder model, onnx
   | ├─dsconfig.yaml   
   | ├─dsdict.yaml     #OpenUtau yaml dictionary
   | └─phonemes.txt    #phoneme list
+  ├─dsvocoder         #Vocoder folder
+  | ├─vocoder.onnx    #Vocoder model, onnx
+  | └─vocoder.yaml
   ├─character.txt     #Basic information of your voicebank
   ├─character.yaml    #Voicebank information for OpenUTAU
   ├─dsconfig.yaml     #Voicebank information for Diffsinger renderer
@@ -157,7 +160,7 @@ use_expr: true              #Include this line if your pitch model supports pitc
 ```
 
 ## variance model
-If your voicebank support energy (ENE) or breathiness (BREC) expression, please include a variance model in your voicebank.
+If your voicebank support energy (ENE) or breathiness (BREC) expression, you have to include a variance model in your voicebank.
 
 Create a subfolder named "dsvariance" under your voicebank folder containing these files:
 
@@ -172,6 +175,22 @@ phonemes: phonemes.txt
 hop_size: 512
 sample_rate: 44100
 predict_dur: true
+```
+
+### Custom vocoder
+If you finetuned your vocoder, you can ship it with your voicebank.
+
+When rendering, if your voicebank have a `dsvocoder` subfolder inside it, OpenUtau will load vocoder from this subfolder. Otherwise OpenUtau will load vocoder installed in OpenUtau according to the vocoder's name declared in dsconfig.yaml
+
+Create a subfolder named "dsvocoder" under your voicebank folder containing these files:
+- vocoder.onnx is exported from python code.
+
+#### vocoder.yaml
+```yaml
+model: "vocoder.onnx" #onnx model file name
+num_mel_bins: 128
+hop_size: 512
+sample_rate: 44100
 ```
 
 ## Export DiffSinger Script (.ds)
