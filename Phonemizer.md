@@ -1,4 +1,4 @@
-The following applies to the `DIFFS`, `DIFFS EN`, `DIFFS RU` and `DIFFS PT` phonemizers (hereafter referred to as the DiffSinger variance phonemizers). They are based on the DiffSinger variance phoneme duration model.
+The following applies to the `DIFFS`, `DIFFS EN`, `DIFFS RU`, `DIFFS PT`, 'DIFFS ES', and 'DIFFS IT' phonemizers (hereafter referred to as the DiffSinger variance phonemizers). They are based on the DiffSinger variance phoneme duration model.
 
 ## Usage
 Users can input lyrics in the following ways:
@@ -115,3 +115,11 @@ The following are the phoneme sets used by each G2P
 **DIFFS RU** (Russian)
 - vowels: `a, aa, ay, ee, i, ii, ja, je, jo, ju, oo, u, uj, uu, y, yy`
 - consonants: `b, bb, c, ch, d, dd, f, ff, g, gg, h, hh, j, k, kk, l, ll, m, mm, n, nn, p, pp, r, rr, s, sch, sh, ss, t, tt, v, vv, z, zh, zz`
+
+**DIFFS ES** (Spanish)
+- vowels: a, e, i, o, u
+- consonants: b, B, ch, d, D, f, g, G, gn, I, k, l, ll, m, n, p, r, rr, s, t, U, w, x, y, Y, z
+
+**DIFFS IT** (Italian)
+- vowels: a, a1, e, e1, EE, i, i1, o, o1, OO, u, u1
+- consonants: b, d, dz, dZZ, f, g, JJ, k, l, LL, m, n, nf, ng, p, r, rr, s, SS, t, ts, tSS, v, w, y, z
