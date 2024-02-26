@@ -90,8 +90,10 @@ augmentation_args:
 use_key_shift_embed: true
 use_speed_embed: true
 
-use_energy_embed: true       # This line is needed if your voicebank supports energy expression
-use_breathiness_embed: true  # This line is needed if your voicebank supports breathiness expression
+use_energy_embed: true       # Whether your voicebank supports energy expression
+use_breathiness_embed: true  # Whether your voicebank supports breathiness expression
+use_voicing_embed: true      # Whether your voicebank supports voicing expression
+use_tension_embed: true      # Whether your voicebank supports tension expression
 
 # These 2 lines are needed if your voicebank uses shallow diffusion
 use_shallow_diffusion: true
@@ -160,7 +162,7 @@ use_expr: true              #Include this line if your pitch model supports pitc
 ```
 
 ## variance model
-If your voicebank support energy (ENE) or breathiness (BREC) expression, you have to include a variance model in your voicebank.
+If your voicebank support energy (ENE), breathiness (BREC), tension (TENC) or voicing (VOIC) expression, you have to include a variance model in your voicebank.
 
 Create a subfolder named "dsvariance" under your voicebank folder containing these files:
 
@@ -175,6 +177,11 @@ phonemes: phonemes.txt
 hop_size: 512
 sample_rate: 44100
 predict_dur: true
+# Which parameters does your variance model support
+predict_energy: true
+predict_breathiness: true
+predict_voicing: true
+predict_tension: true
 ```
 
 ### Custom vocoder
