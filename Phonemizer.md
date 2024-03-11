@@ -1,4 +1,14 @@
-The following applies to the `DIFFS`, `DIFFS EN`, `DIFFS RU`, `DIFFS PT`, `DIFFS ES`, and `DIFFS IT` phonemizers (hereafter referred to as the DiffSinger variance phonemizers). They are based on the DiffSinger variance phoneme duration model.
+The following applies to the phonemizers based on the DiffSinger variance phoneme duration model, including:
+* DIFFS Located in the General category
+* DIFFS ZH Mandarin Chinese
+* DIFFS ZH-YEU Cantonese
+* DIFFS JA Japanese
+* DIFFS EN English
+* DIFFS ES Spanish
+* DIFFS IT Italian
+* DIFFS KO Korean
+* DIFFS PT Portuguese
+* DIFFS RU Russian
 
 ## Usage
 Users can input lyrics in the following ways:
@@ -42,7 +52,8 @@ Use [dict-to-opu.py](https://github.com/oxygen-dioxide/diffsinger-tools/blob/mai
 The dictionary format is as follows:
 ```yaml
 # Symbols part: The type of each phoneme. It needs to include all the phonemes supported by the sound source.
-# type can be vowel, stop, affricate, aspirate, liquid, nasal, fricative, semivowel, but OpenUTAU only cares whether a phoneme is vowel.
+# type can be vowel, stop, affricate, aspirate, liquid, nasal, fricative, semivowel.
+# OpenUTAU only cares whether a phoneme is vowel or semivowel. In all other cases, the phoneme is treated as a consonant.
 symbols:
 - symbol: SP
    type: vowel
@@ -67,7 +78,13 @@ symbols:
 |Phonemer|Dictionary file name|
 |-|-|
 |DIFFS|dsdict.yaml|
+|DIFFS ZH|dsdict-zh.yaml|
+|DIFFS ZH-YEU|dsdict-zh-yue.yaml|
+|DIFFS JA|dsdict-ja.yaml|
 |DIFFS EN|dsdict-en.yaml|
+|DIFFS ES|dsdict-es.yaml|
+|DIFFS IT|dsdict-it.yaml|
+|DIFFS KO|dsdict-ko.yaml|
 |DIFFS PT|dsdict-pt.yaml|
 |DIFFS RU|dsdict-ru.yaml|
 
@@ -108,14 +125,6 @@ The following are the phoneme sets used by each G2P
 - vowels: `aa, ae, ah, ao, aw, ay, eh, er, ey, ih, iy, ow, oy, uh, uw`
 - consonants: `b, ch, d, dh, f, g, hh, jh, k, l, m, n, ng, p, r, s, sh, t, th, v, w, y, z, zh`
 
-**DIFFS PT** (Portuguese)
-- vowels: `a, a~, e, e~, E, i, i~, o, o~, O, u, u~`
-- consonants: `b, d, dZ, f, g, j, j~, J, k, l, L, m, n, p, r, R, s, S, t, tS, v, w, w~, X, z, Z`
-
-**DIFFS RU** (Russian)
-- vowels: `a, aa, ay, ee, i, ii, ja, je, jo, ju, oo, u, uj, uu, y, yy`
-- consonants: `b, bb, c, ch, d, dd, f, ff, g, gg, h, hh, j, k, kk, l, ll, m, mm, n, nn, p, pp, r, rr, s, sch, sh, ss, t, tt, v, vv, z, zh, zz`
-
 **DIFFS ES** (Spanish)
 - vowels: `a, e, i, o, u`
 - consonants: `b, B, ch, d, D, f, g, G, gn, I, k, l, ll, m, n, p, r, rr, s, t, U, w, x, y, Y, z`
@@ -123,3 +132,11 @@ The following are the phoneme sets used by each G2P
 **DIFFS IT** (Italian)
 - vowels: `a, a1, e, e1, EE, i, i1, o, o1, OO, u, u1`
 - consonants: `b, d, dz, dZZ, f, g, JJ, k, l, LL, m, n, nf, ng, p, r, rr, s, SS, t, ts, tSS, v, w, y, z`
+
+**DIFFS PT** (Portuguese)
+- vowels: `a, a~, e, e~, E, i, i~, o, o~, O, u, u~`
+- consonants: `b, d, dZ, f, g, j, j~, J, k, l, L, m, n, p, r, R, s, S, t, tS, v, w, w~, X, z, Z`
+
+**DIFFS RU** (Russian)
+- vowels: `a, aa, ay, ee, i, ii, ja, je, jo, ju, oo, u, uj, uu, y, yy`
+- consonants: `b, bb, c, ch, d, dd, f, ff, g, gg, h, hh, j, k, kk, l, ll, m, mm, n, nn, p, pp, r, rr, s, sch, sh, ss, t, tt, v, vv, z, zh, zz`
