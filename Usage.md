@@ -2,7 +2,7 @@
 * If you run into a bug, feel free to [provide feedback](https://github.com/xunmengshe/OpenUtau/issues/new?assignees=&labels=&template=bug-report.yml). It's suggested to provide a full snapshot of your OpenUtau window, your ustx file and OpenUtau log file.
 
 ### Developer notices
-* Please DON'T create pull requests towards this repo. This repo is for building and releasing only. If you want to add new features to OpenUtau for Diffsinger, please fork [oxygen-dioxide/OpenUtau](https://github.com/oxygen-dioxide/OpenUtau). Diffsinger renderer is being developed in [diffsinger](https://github.com/oxygen-dioxide/OpenUtau/tree/diffsinger) branch.
+* Please DON'T create pull requests towards this repo. This repo is for building and releasing only. If you want to add new features to OpenUtau for Diffsinger, please fork and create pull requests towards [stakira/OpenUtau](https://github.com/stakira/OpenUtau).
 
 ## Usage
 1. Download [OpenUtau for Diffsinger](https://github.com/xunmengshe/OpenUtau/releases). 
