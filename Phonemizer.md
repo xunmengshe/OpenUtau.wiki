@@ -1,7 +1,7 @@
 The following applies to the phonemizers based on the DiffSinger variance phoneme duration model, including:
 * DIFFS Located in the General category
 * DIFFS ZH Mandarin Chinese
-* DIFFS ZH-YEU Cantonese
+* DIFFS ZH-YUE Cantonese
 * DIFFS JA Japanese
 * DIFFS EN English
 * DIFFS ES Spanish
