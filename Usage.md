@@ -35,10 +35,14 @@ You can also adjust the range of each expression in this menu.
 <img src="https://user-images.githubusercontent.com/54425948/212444421-ad399723-d2ba-4e0e-9341-3aa40f502304.png" width="400"/>
 
 ### Phonemizers
-OpenUtau for Diffsinger has 5 phonemizers for Diffsinger
+DiffSinger phonemizers startswith "DIFFS" and are located in their corresponding language category. There are diffsinger phonemizers for various language. For example, `DIFFS ZH` is DiffSinger Chinese phonemzier, and `DIFFS EN` is DiffSinger English phonemizer.
 
-In most cases you don't need to manually choose phonemizer. OpenUtau will choose the phonemizer suitable for your voicebank automatically.
-- DIFFS is located in General category. It is based on the latest Diffsinger Variance model. It supports custom languages.
+A DiffSinger voicebank may support one or more languages. In most cases you don't need to manually choose a phonemizer. OpenUtau will choose the phonemizer suitable for your voicebank automatically. You can view the voicebank's readme.txt, website or ask the developer of the voicebank to know which languages it supports.
+
+See [here](https://github.com/xunmengshe/OpenUtau/wiki/Phonemizer) for details.
+
+#### Old Phonemizers
+A few old voicebanks may use one of these phonemizers below. Most of the time you don't need to use them.
 - DIFFS RHY located in ZH category. It is based on the [Diffsinger rhythmizer timing model](https://github.com/openvpi/DiffSinger/releases/tag/v1.4.1) which produces better result. Before using, please [download the model](https://github.com/xunmengshe/OpenUtau/releases/download/0.0.0.0/rhythmizer_zh_opencpop_strict.dsvocoder) and drag it into OpenUtau to install.
 - ENUNU X is located in General category. It is based on the NNSVS timing model. It supports any language supported by ENUNU/NNSVS. [Usage](https://github.com/oxygen-dioxide/nnsvs-onnx/wiki/Usage)
 - ENUNU X EN is located in EN category. It is based on the NNSVS timing model. It supports English voicebanks using CMUDict and is compatible with the EN VCCV phonemizer. [Usage](https://github.com/oxygen-dioxide/nnsvs-onnx/wiki/Usage)
