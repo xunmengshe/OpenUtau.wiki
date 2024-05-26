@@ -12,7 +12,7 @@ The following applies to the phonemizers based on the DiffSinger variance phonem
 
 ## Usage
 Users can input lyrics in the following ways:
-- Input the lyrics directly. By default, the pronunciation of the lyrics in the dictionary is used. If the lyrics are not in the dictionary, the phonemizer will try to interpret the lyrics as a sequence of phonemes. If the lyrics are wrong, the phonemizer will use `SP` by default.
+- Input the lyrics directly. By default, the pronunciation of the lyrics in the dictionary is used. If the lyrics are not in the dictionary, the phonemizer will try to interpret the lyrics as a sequence of phonemes. If the lyrics are wrong, the phonemizer will show error.
 
 ![image](https://github.com/xunmengshe/OpenUtau/assets/54425948/3c636ae7-16d6-44cc-ad34-e6faacaf6c93)
 
