@@ -35,7 +35,7 @@ You can also adjust the range of each expression in this menu.
 <img src="https://user-images.githubusercontent.com/54425948/212444421-ad399723-d2ba-4e0e-9341-3aa40f502304.png" width="400"/>
 
 ### Phonemizers
-DiffSinger phonemizers startswith "DIFFS" and are located in their corresponding language category. There are diffsinger phonemizers for various language. For example, `DIFFS ZH` is DiffSinger Chinese phonemzier, and `DIFFS EN` is DiffSinger English phonemizer.
+DiffSinger phonemizers startswith "DIFFS" and are located in their corresponding language category. There are diffsinger phonemizers for various languages. For example, `DIFFS ZH` is for Chinese, and `DIFFS EN` is for English.
 
 A DiffSinger voicebank may support one or more languages. In most cases you don't need to manually choose a phonemizer. OpenUtau will choose the phonemizer suitable for your voicebank automatically. You can view the voicebank's readme.txt, website or ask the developer of the voicebank to know which languages it supports.
 
