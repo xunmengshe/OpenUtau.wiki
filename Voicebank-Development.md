@@ -2,6 +2,7 @@
 * The package format for Diffsinger voicebanks and vocoders may change in the future and break the compatibility.
 * All the text files should be encoded in utf-8. If you don't know what it is, please use English letters and digits only.
 * You can only use English letters and digits for file names and folder names.
+* If you edited the voicebank, you don't need to fully reopen OpenUtau. Just refresh singers and reopen the ustx project.
 * If you have run into a bug, feel free to [provide feedback](https://github.com/xunmengshe/OpenUtau/issues/new?assignees=&labels=&template=bug-report.yml). It's suggested to provide a full snapshot of your OpenUtau window, your ustx file and OpenUtau log file.
 
 ## voicebank packaging
